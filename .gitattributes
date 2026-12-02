@@ -1,0 +1,2 @@
+tasks/**/instruction.md -text
+tasks/**/environment/workspace/** -text
