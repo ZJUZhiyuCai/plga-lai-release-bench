@@ -1,0 +1,36 @@
+{
+  "candidate": "plga-ivr-equivalence",
+  "analysis": "Sensitivity check on the original 200 pilot-fit streams for scalar absolute f2 error; frozen pilot and STOP decision preserved.",
+  "quantile": 0.9875,
+  "instances": {
+    "RILL": {
+      "empirical": 5.759337212951219,
+      "half_normal": 4.893291087283342,
+      "T_noise": 5.759337212951219,
+      "official_abs_error": 2.7651056814783743,
+      "plugin_vs_reference_abs_difference": 0.0
+    },
+    "SAND": {
+      "empirical": 6.52597381315486,
+      "half_normal": 7.225500484250679,
+      "T_noise": 7.225500484250679,
+      "official_abs_error": 2.9507671811511145,
+      "plugin_vs_reference_abs_difference": 1.4210854715202004e-14
+    },
+    "TARN": {
+      "empirical": 7.051928383202299,
+      "half_normal": 6.696401575621054,
+      "T_noise": 7.085861537084583,
+      "official_abs_error": 5.450662720834295,
+      "plugin_vs_reference_abs_difference": 7.105427357601002e-15
+    },
+    "URSA": {
+      "empirical": 4.563095642813461,
+      "half_normal": 4.6672796966727725,
+      "T_noise": 4.6672796966727725,
+      "official_abs_error": 2.2171240001096493,
+      "plugin_vs_reference_abs_difference": 7.105427357601002e-15
+    }
+  },
+  "conclusion": "The plug-in central estimate reproduces the reference central estimate in all four instances; a central-error threshold that accepts the reference cannot separate them."
+}

@@ -1,0 +1,10 @@
+{
+  "timestamp_utc": "2026-12-06T07:17:54+00:00",
+  "document": "prescreen-protocol.md",
+  "sha256": "93da969884fc69bb5c58b2f20913d0e5cd8f51974feaa9d56e4c994fe82ddbf6",
+  "official_seed_namespace": "plga.v06.official",
+  "pilot_n": 200,
+  "pilot_holdout_n": 200,
+  "calibration_n": 1200,
+  "independent_holdout_n": 1000
+}

@@ -1,0 +1,173 @@
+{
+  "shelf": [
+    {
+      "doi": "10.1208/s12249-011-9657-3",
+      "title": "The Application of the Accelerated Stability Assessment Program (ASAP) to Quality by Design (QbD) for Drug Product Stability",
+      "publisher": "Springer Science and Business Media LLC",
+      "doi_org_http": 302,
+      "registered_landing_host": "link.springer.com",
+      "registry": "Crossref",
+      "year": 2011
+    },
+    {
+      "doi": "10.1007/s11095-006-9201-4",
+      "title": "Improved Protocol and Data Analysis for Accelerated Shelf-Life Estimation of Solid Dosage Forms",
+      "publisher": "Springer Science and Business Media LLC",
+      "doi_org_http": 302,
+      "registered_landing_host": "link.springer.com",
+      "registry": "Crossref",
+      "year": 2007
+    }
+  ],
+  "phase": [
+    {
+      "doi": "10.1007/s11095-025-03840-4",
+      "title": "Development of a Melting Point Depression Method to Measure the Solubility of a Small-Molecule Drug in Poly-Lactic-co-Glycolic Acid (PLGA)",
+      "publisher": "Springer Science and Business Media LLC",
+      "doi_org_http": 302,
+      "registered_landing_host": "link.springer.com",
+      "registry": "Crossref",
+      "year": 2025
+    },
+    {
+      "doi": "10.1016/j.ijpharm.2010.08.013",
+      "title": "A thermal analysis method to predict the complete phase diagram of drug–polymer solid dispersions",
+      "publisher": "Elsevier BV",
+      "doi_org_http": 302,
+      "registered_landing_host": "linkinghub.elsevier.com",
+      "registry": "Crossref",
+      "year": 2010
+    },
+    {
+      "doi": "10.1002/jctb.5010020901",
+      "title": "Ideal copolymers and the second‐order transitions of synthetic rubbers. i. non‐crystalline copolymers",
+      "publisher": "Wiley",
+      "doi_org_http": 302,
+      "registered_landing_host": "onlinelibrary.wiley.com",
+      "registry": "Crossref",
+      "year": 1952
+    },
+    {
+      "doi": "10.3390/polym14050993",
+      "title": "Glass Transition Temperature of PLGA Particles and the Influence on Drug Delivery Applications",
+      "publisher": "MDPI AG",
+      "doi_org_http": 302,
+      "registered_landing_host": "www.mdpi.com",
+      "registry": "Crossref",
+      "year": 2022
+    }
+  ],
+  "stereo": [
+    {
+      "doi": "10.1093/biomet/17.1-2.84",
+      "title": "THE CORPUSCLE PROBLEM. A MATHEMATICAL STUDY OF A BIOMETRIC PROBLEM",
+      "publisher": "Oxford University Press (OUP)",
+      "doi_org_http": 302,
+      "registered_landing_host": "academic.oup.com",
+      "registry": "Crossref",
+      "year": 1925
+    },
+    {
+      "doi": "10.5566/ias.2133",
+      "title": "Resolution of the Wicksell's equation by Minimum Distance Estimation",
+      "publisher": "Slovenian Society for Stereology and Quantitative Image Analysis",
+      "doi_org_http": 302,
+      "registered_landing_host": "www.ias-iss.org",
+      "registry": "Crossref",
+      "year": 2019
+    },
+    {
+      "doi": "10.1016/S0168-3659(01)00289-9",
+      "title": "Fabrication of PLG microspheres with precisely controlled and monodisperse size distributions",
+      "publisher": "Elsevier BV",
+      "doi_org_http": 302,
+      "registered_landing_host": "linkinghub.elsevier.com",
+      "registry": "Crossref",
+      "year": 2001
+    }
+  ],
+  "headspace": [
+    {
+      "doi": "10.1007/BF02278560",
+      "title": "Determination of gas-liquid partition coefficients by automatic equilibrium headspace-gas chromatography utilizing the phase ratio variation method",
+      "publisher": "Springer Science and Business Media LLC",
+      "doi_org_http": 302,
+      "registered_landing_host": "link.springer.com",
+      "registry": "Crossref",
+      "year": 1993
+    },
+    {
+      "doi": "10.1007/BF02327895",
+      "title": "Theory and practice of multiple headspace extraction",
+      "publisher": "Springer Science and Business Media LLC",
+      "doi_org_http": 302,
+      "registered_landing_host": "link.springer.com",
+      "registry": "Crossref",
+      "year": 1991
+    },
+    {
+      "doi": "10.1007/s11095-024-03744-9",
+      "title": "Acceleration of Final Residual Solvent Extraction From Poly(lactide-co-glycolide) Microparticles",
+      "publisher": "Springer Science and Business Media LLC",
+      "doi_org_http": 302,
+      "registered_landing_host": "link.springer.com",
+      "registry": "Crossref",
+      "year": 2024
+    }
+  ],
+  "ivivc": [
+    {
+      "doi": "10.1016/j.ejpb.2017.12.007",
+      "title": "In vivo release of peptide-loaded PLGA microspheres assessed through deconvolution coupled with mechanistic approach",
+      "publisher": "Elsevier BV",
+      "doi_org_http": 302,
+      "registered_landing_host": "linkinghub.elsevier.com",
+      "registry": "Crossref",
+      "year": 2018
+    }
+  ],
+  "mechanism": [
+    {
+      "doi": "10.1021/acsbiomaterials.0c01228",
+      "title": "Phenomenology of the Initial Burst Release of Drugs from PLGA Microparticles",
+      "publisher": "American Chemical Society (ACS)",
+      "doi_org_http": 302,
+      "registered_landing_host": "pubs.acs.org",
+      "registry": "Crossref",
+      "year": 2020
+    }
+  ],
+  "equivalence": [
+    {
+      "doi": "10.1016/j.cmpb.2021.106449",
+      "title": "Estimators and confidence intervals of <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" altimg=\"si1.svg\"><mml:msub><mml:mi>f</mml:mi><mml:mn>2</mml:mn></mml:msub></mml:math> using bootstrap methodology for the comparison of dissolution profiles",
+      "publisher": "Elsevier BV",
+      "doi_org_http": 302,
+      "registered_landing_host": "linkinghub.elsevier.com",
+      "registry": "Crossref",
+      "year": 2021
+    }
+  ],
+  "active": [
+    {
+      "doi": "10.1177/009286159502900321",
+      "title": "Sparse-Sampling Optimal Designs in Pharmacokinetics and Toxicokinetics",
+      "publisher": "Springer Science and Business Media LLC",
+      "doi_org_http": 302,
+      "registered_landing_host": "journals.sagepub.com",
+      "registry": "Crossref",
+      "year": 1995
+    }
+  ],
+  "tdm": [
+    {
+      "doi": "10.1016/j.addr.2024.115421",
+      "title": "Model-informed precision dosing: State of the art and future perspectives",
+      "publisher": "Elsevier BV",
+      "doi_org_http": 302,
+      "registered_landing_host": "linkinghub.elsevier.com",
+      "registry": "Crossref",
+      "year": 2024
+    }
+  ]
+}
