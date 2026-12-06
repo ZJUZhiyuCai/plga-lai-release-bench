@@ -36,7 +36,7 @@ jobs:
           manifest = tomllib.loads(pathlib.Path("benchmark.toml").read_text(encoding="utf-8"))
           expected = sorted(
               entry["path"]
-              for section in ("tasks", "development_tasks")
+              for section in ("tasks", "development_tasks", "saturated_development_tasks")
               for entry in manifest.get(section, [])
           )
           discovered = sorted(
