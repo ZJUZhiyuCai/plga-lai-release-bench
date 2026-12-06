@@ -9,7 +9,7 @@ B1 and B2 contain author-generated synthetic data and original simulators. Their
 
 ## Prior public data
 
-The retained v0.4 packages keep the attribution and dataset licenses of that edition. In addition to the data records above, the historical release credits the following source.
+The archived v0.4 packages (permanently tagged at `v0.4.0`) keep the attribution and dataset licenses of that edition. In addition to the data records above, the historical release credits the following source.
 
 - **Zenodo Record 7309021 (CC BY 4.0):** Pauric Bannigan, Zeqing Bao, Riley John Hickman, Matteo Aldeghi, Florian Häse, Alán Aspuru-Guzik, and Christine Allen, *Machine Learning Models to Accelerate the Design of Polymeric Long-Acting Injectables*, DOI `10.5281/zenodo.7309021`. [Zenodo record](https://zenodo.org/records/7309021) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 

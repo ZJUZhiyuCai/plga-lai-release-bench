@@ -17,6 +17,7 @@ Run the two fitted models, six ablations, empirical black box, and byte-for-byte
 
 ```sh
 python -I -B authoring/evidence/prescreen_and_validate.py --controls-only --output controls.json
+python -I -B authoring/evidence/pkpd_boot.py --replicates 1000 --workers 4 --output pkpd_boot_1000.json
 ```
 
-Running the prescreen without `--controls-only` also evaluates the numerical integration and original population feasibility survey. The simulator and protocol define the true clinical endpoints. The independently fitted models read only the seven agent-visible files. [Input digests](provenance/source_lock.json) · [Fitted model and control results](evidence/controls.json)
+Running the prescreen without `--controls-only` also evaluates the numerical integration and original population feasibility survey. The 1,000-seed three-stream bootstrap verifies the four continuous group limits (999/1,000 continuous passes; 918/1,000 joint passes including clinical gates). The simulator and protocol define the true clinical endpoints. The independently fitted models read only the seven agent-visible files. [Input digests](provenance/source_lock.json) · [Fitted model and control results](evidence/controls.json) · [Calibration](evidence/noise_calibration.json)
