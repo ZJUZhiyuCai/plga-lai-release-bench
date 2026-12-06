@@ -1,0 +1,8 @@
+# Upstream exception slugs; original reviewer comments omitted.
+particle-physics-fastsim
+exaspim
+glm-aed2-calibration
+rbc-temperature-inference
+w-boson-mass
+honey-dipper-rupture
+tumor-area-selection

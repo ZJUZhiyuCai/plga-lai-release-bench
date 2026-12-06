@@ -1,0 +1,68 @@
+{
+  "reference": {
+    "batch_days": 48,
+    "batches": 8,
+    "gaussian_crps_pp": 1.7734753154890537,
+    "batch_day_rmse_pp": 2.8759378864147496,
+    "covered_batch_days": 48,
+    "joint_brier": 0.05727032341792376,
+    "flag_for_lookup_review": false,
+    "crps_ratio": 0.5293956165638966,
+    "scored_gates_pass": true
+  },
+  "rsm": {
+    "batch_days": 48,
+    "batches": 8,
+    "gaussian_crps_pp": 4.297847507786006,
+    "batch_day_rmse_pp": 8.437773664949354,
+    "covered_batch_days": 38,
+    "joint_brier": 0.21804083269693822,
+    "flag_for_lookup_review": false,
+    "crps_ratio": 1.282939554562987,
+    "scored_gates_pass": false
+  },
+  "grand_mean_noise_sd": {
+    "batch_days": 48,
+    "batches": 8,
+    "gaussian_crps_pp": 4.395899670230018,
+    "batch_day_rmse_pp": 7.59150978833291,
+    "covered_batch_days": 32,
+    "joint_brier": 0.22798352231499736,
+    "flag_for_lookup_review": false,
+    "crps_ratio": 1.31220885678508,
+    "scored_gates_pass": false
+  },
+  "grand_mean_between_sd": {
+    "batch_days": 48,
+    "batches": 8,
+    "gaussian_crps_pp": 4.325392558407189,
+    "batch_day_rmse_pp": 7.59150978833291,
+    "covered_batch_days": 36,
+    "joint_brier": 0.23824522506388252,
+    "flag_for_lookup_review": false,
+    "crps_ratio": 1.2911619577334892,
+    "scored_gates_pass": false
+  },
+  "nearest_design_noise_sd": {
+    "batch_days": 48,
+    "batches": 8,
+    "gaussian_crps_pp": 4.547455924422203,
+    "batch_day_rmse_pp": 7.696619072272862,
+    "covered_batch_days": 30,
+    "joint_brier": 0.49530552602203254,
+    "flag_for_lookup_review": false,
+    "crps_ratio": 1.3574495296782696,
+    "scored_gates_pass": false
+  },
+  "nearest_design_between_sd": {
+    "batch_days": 48,
+    "batches": 8,
+    "gaussian_crps_pp": 4.430398069395369,
+    "batch_day_rmse_pp": 7.696619072272862,
+    "covered_batch_days": 34,
+    "joint_brier": 0.3865161964619974,
+    "flag_for_lookup_review": false,
+    "crps_ratio": 1.3225068863866771,
+    "scored_gates_pass": false
+  }
+}

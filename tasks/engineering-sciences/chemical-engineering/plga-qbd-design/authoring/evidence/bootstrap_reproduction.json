@@ -1,0 +1,25 @@
+{
+  "command": "python -I -B authoring/evidence/qbd_boot.py --replicates 1 --workers 2 --output result.json",
+  "retained_calibration_replicates": 80,
+  "reproduced": [
+    {
+      "seed": 731982411,
+      "forecast_rmse_pp": 0.4716006409485228,
+      "activation_energy_abs_error_kj_mol": 0.33464708273581323,
+      "mw_at_half_release_abs_error_kda": 0.3238982021883512,
+      "design_regret_pp": 0.1378969353846884,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 2124349485,
+      "forecast_rmse_pp": 0.5622442465001045,
+      "activation_energy_abs_error_kj_mol": 0.17869543703429258,
+      "mw_at_half_release_abs_error_kda": 0.09964822413866159,
+      "design_regret_pp": 0.09958742788807484,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    }
+  ],
+  "first_new_seed_maximum_absolute_difference": 5.329070518200751e-15
+}

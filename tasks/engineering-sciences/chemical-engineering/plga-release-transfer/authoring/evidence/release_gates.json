@@ -1,0 +1,39 @@
+{
+  "edition": "0.5.0",
+  "visibility": "public development task, excluded from blind evaluation",
+  "supersedes": "v0.5.0-alpha.1（候选 358cff76）已被 v0.5.0 发布取代。",
+  "legacy_gates": {
+    "G1": {
+      "status": "passed",
+      "name": "Package checksum, static checks and local Harbor"
+    },
+    "G2": {
+      "status": "passed",
+      "name": "Mendeley dataset DOI and workbook SHA-256"
+    },
+    "G3": {
+      "status": "reclassified_public_development_only",
+      "name": "Public projection and v0.4.0 attribution/linkage audit"
+    },
+    "G4": {
+      "status": "cancelled_by_owner",
+      "name": "TBS /cheat red team"
+    },
+    "G5": {
+      "status": "manifest_approved_subject_to_g6_regression",
+      "name": "Prepare public change, reconstruct with private bundle and approve manifest"
+    },
+    "G6": {
+      "status": "blocked_regression_failed",
+      "name": "Approved publication, fresh remote clone and verification"
+    }
+  },
+  "legacy_ledger_sha256": "cc0ad561d610d466bab23b2538c85232582eac4d998d51e50dd4232a5b71b3ce",
+  "G6": {
+    "status": "superseded",
+    "prior_candidate": "358cff76efaf041c0b11e0e7411d9535ff3e5e92",
+    "external_actions_executed": 0,
+    "reason": "Four retired README files differed. No alpha tag was created."
+  },
+  "v050_acceptance": "harbor_validation.json"
+}

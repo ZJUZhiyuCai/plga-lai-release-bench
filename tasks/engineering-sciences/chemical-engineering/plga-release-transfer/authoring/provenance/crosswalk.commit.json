@@ -1,0 +1,5 @@
+{
+  "algorithm": "sha256",
+  "message": "32 raw salt bytes || UTF-8 compact sorted-key JSON of mapping",
+  "sha256": "dc45854cc55dbdb57d966d72b4388446e303c3737250f3b9b83a954b9edc4d50"
+}

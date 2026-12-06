@@ -1,0 +1,18 @@
+{
+  "edition": "0.5",
+  "units": "percentage points",
+  "basis": "Rounded public inputs, unchanged hidden measurements, sigma 1 pp, 1,000 paired six-instance draws",
+  "instances": {
+    "ESTER_HI":    {"fi": 19,  "rmse_max_pp": 5.4895, "official_rmse_pp": 4.2227},
+    "CO_85_15":    {"fi": 36,  "rmse_max_pp": 6.6109, "official_rmse_pp": 3.7366},
+    "PRED_FORM_4": {"fi": 209, "rmse_max_pp": 8.0362, "official_rmse_pp": 4.3971},
+    "DENSE_LOW":   {"fi": 150, "rmse_max_pp": 4.6034, "official_rmse_pp": 1.2505},
+    "DENSE_MID":   {"fi": 151, "rmse_max_pp": 4.3689, "official_rmse_pp": 2.6828},
+    "DENSE_HIGH":  {"fi": 152, "rmse_max_pp": 5.7942, "official_rmse_pp": 2.7918}
+  },
+  "implementation_comparison_pp": 0.02,
+  "min_a_priori_margin": 1.2,
+  "min_joint_oos": 0.93,
+  "relative_drift_for_review": 0.05,
+  "dense_low_decision": "The first 100 draws give 4.0122 pp against the blueprint's 3.9680 pp. The expanded empirical quantile binds at 4.6034 pp. The old threshold rejects 21/1000 draws against a 0.05/6 per-instance budget."
+}

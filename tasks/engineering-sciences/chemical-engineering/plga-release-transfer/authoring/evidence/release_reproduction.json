@@ -1,0 +1,23 @@
+{
+  "run": "v0.5.0",
+  "checks": {
+    "noise_bootstrap.json": {
+      "canonical_sha256": "74ae731ac59f6461127d7872a70615ed7c9ee17fad62a13770e2c32a4538feb0",
+      "rerun_sha256": "74ae731ac59f6461127d7872a70615ed7c9ee17fad62a13770e2c32a4538feb0",
+      "values_identical": true
+    },
+    "grid_invariance.json": {
+      "canonical_sha256": "afd3d18da844a38151dd401a15c776390dbca293fce2f118167952c831b1762e",
+      "rerun_sha256": "afd3d18da844a38151dd401a15c776390dbca293fce2f118167952c831b1762e",
+      "values_identical": true
+    },
+    "null_census.json": {
+      "canonical_sha256": "1cd4f96ffd74c830eadc20977bee00d8b56331d8014915c7039408887120cd90",
+      "rerun_sha256": "1cd4f96ffd74c830eadc20977bee00d8b56331d8014915c7039408887120cd90",
+      "values_identical": true
+    }
+  },
+  "bootstrap_replicates": 1000,
+  "joint_oos_fraction": 0.96649,
+  "suite_overlap": "suite_overlap.json"
+}

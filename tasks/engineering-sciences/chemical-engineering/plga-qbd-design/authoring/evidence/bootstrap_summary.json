@@ -1,0 +1,729 @@
+{
+  "source": "Paired-assay parametric bootstrap, fixed original dataset and 80 new seeds",
+  "source_file_sha256": "936604203e49b364ce37135a9671694ab1b38b5ff0f4387ffbaf3f34bb16bf9d",
+  "official_seed": 731982411,
+  "new_datasets": 80,
+  "joint_passes": 80,
+  "records": [
+    {
+      "seed": 2124349485,
+      "forecast_rmse_pp": 0.5622442465001045,
+      "activation_energy_abs_error_kj_mol": 0.17869543703429258,
+      "mw_at_half_release_abs_error_kda": 0.09964822413866692,
+      "design_regret_pp": 0.09958742788807484,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 686037816,
+      "forecast_rmse_pp": 0.29885149051044224,
+      "activation_energy_abs_error_kj_mol": 0.7017645337933942,
+      "mw_at_half_release_abs_error_kda": 0.007566334000703279,
+      "design_regret_pp": 0.6801415299939286,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 1803662374,
+      "forecast_rmse_pp": 0.3984743707197541,
+      "activation_energy_abs_error_kj_mol": 0.21264465448922465,
+      "mw_at_half_release_abs_error_kda": 0.1028807106879377,
+      "design_regret_pp": 0.09975025398162263,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 852974375,
+      "forecast_rmse_pp": 0.7432221429337468,
+      "activation_energy_abs_error_kj_mol": 0.3532049746392829,
+      "mw_at_half_release_abs_error_kda": 0.05030458132493365,
+      "design_regret_pp": 0.45228047298241947,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 1022678822,
+      "forecast_rmse_pp": 0.34894255230483384,
+      "activation_energy_abs_error_kj_mol": 0.012768785143379091,
+      "mw_at_half_release_abs_error_kda": 0.0030576173992162836,
+      "design_regret_pp": 0.0545783528845476,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 955458376,
+      "forecast_rmse_pp": 0.5346909039794251,
+      "activation_energy_abs_error_kj_mol": 0.19337804396631952,
+      "mw_at_half_release_abs_error_kda": 0.03842729010898793,
+      "design_regret_pp": 0.12283340933716147,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 469458348,
+      "forecast_rmse_pp": 0.2498806314824382,
+      "activation_energy_abs_error_kj_mol": 0.4467846772131452,
+      "mw_at_half_release_abs_error_kda": 0.001187458297966515,
+      "design_regret_pp": 0.12215801234324886,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 581986664,
+      "forecast_rmse_pp": 0.5614527697765586,
+      "activation_energy_abs_error_kj_mol": 0.59506554453219,
+      "mw_at_half_release_abs_error_kda": 0.006438119235475881,
+      "design_regret_pp": 0.3214336796008297,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 375623393,
+      "forecast_rmse_pp": 0.2511004742986495,
+      "activation_energy_abs_error_kj_mol": 0.25149601820346845,
+      "mw_at_half_release_abs_error_kda": 0.0745402257590424,
+      "design_regret_pp": 0.07767350031062392,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 2072180585,
+      "forecast_rmse_pp": 0.5356176950667904,
+      "activation_energy_abs_error_kj_mol": 0.06217700166186546,
+      "mw_at_half_release_abs_error_kda": 0.00836723933270278,
+      "design_regret_pp": 0.1299033721884939,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 729355727,
+      "forecast_rmse_pp": 0.6917306301602045,
+      "activation_energy_abs_error_kj_mol": 0.37811875936897366,
+      "mw_at_half_release_abs_error_kda": 0.23163156335611212,
+      "design_regret_pp": 0.314749328077383,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 413083680,
+      "forecast_rmse_pp": 0.5181580260291475,
+      "activation_energy_abs_error_kj_mol": 0.1029536472755126,
+      "mw_at_half_release_abs_error_kda": 0.008538794871716604,
+      "design_regret_pp": 0.335951029327358,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 554043156,
+      "forecast_rmse_pp": 0.20677126397001522,
+      "activation_energy_abs_error_kj_mol": 0.36497992620124364,
+      "mw_at_half_release_abs_error_kda": 0.060597536437468236,
+      "design_regret_pp": 0.11072764100426014,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 423579761,
+      "forecast_rmse_pp": 0.2412040809194027,
+      "activation_energy_abs_error_kj_mol": 0.007811735680832044,
+      "mw_at_half_release_abs_error_kda": 0.04290615875985182,
+      "design_regret_pp": 0.1789578681010937,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 1311597987,
+      "forecast_rmse_pp": 0.39859339660250576,
+      "activation_energy_abs_error_kj_mol": 0.3164147876927643,
+      "mw_at_half_release_abs_error_kda": 0.2736523648303102,
+      "design_regret_pp": 0.20753122160469673,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 125283828,
+      "forecast_rmse_pp": 0.4110662063674008,
+      "activation_energy_abs_error_kj_mol": 0.20049794130007115,
+      "mw_at_half_release_abs_error_kda": 0.011838011628384493,
+      "design_regret_pp": 0.052018893354556894,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 1218494548,
+      "forecast_rmse_pp": 0.4790767149221107,
+      "activation_energy_abs_error_kj_mol": 0.5693197779021375,
+      "mw_at_half_release_abs_error_kda": 0.04573353126042079,
+      "design_regret_pp": 0.1421396146505458,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 1254493030,
+      "forecast_rmse_pp": 0.19081263853657543,
+      "activation_energy_abs_error_kj_mol": 0.5121462645356729,
+      "mw_at_half_release_abs_error_kda": 0.27069245290418387,
+      "design_regret_pp": 0.3637231257845954,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 1501887129,
+      "forecast_rmse_pp": 0.27622285333096386,
+      "activation_energy_abs_error_kj_mol": 0.20251417228928403,
+      "mw_at_half_release_abs_error_kda": 0.014284639253139275,
+      "design_regret_pp": 0.15907332897920412,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 1557580346,
+      "forecast_rmse_pp": 0.7849327313853175,
+      "activation_energy_abs_error_kj_mol": 0.06806933415091976,
+      "mw_at_half_release_abs_error_kda": 0.13728830785327872,
+      "design_regret_pp": 0.2722051504077143,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 436998680,
+      "forecast_rmse_pp": 0.9721014249443377,
+      "activation_energy_abs_error_kj_mol": 0.5383912485156088,
+      "mw_at_half_release_abs_error_kda": 0.14781378364262387,
+      "design_regret_pp": 0.2603938730160422,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 1327366575,
+      "forecast_rmse_pp": 0.7619754571202009,
+      "activation_energy_abs_error_kj_mol": 0.009072518834088328,
+      "mw_at_half_release_abs_error_kda": 0.1482523980579522,
+      "design_regret_pp": 0.2778908620335585,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 174395947,
+      "forecast_rmse_pp": 0.21232811811372634,
+      "activation_energy_abs_error_kj_mol": 0.38237928658490716,
+      "mw_at_half_release_abs_error_kda": 0.18476133323698996,
+      "design_regret_pp": 0.22074691374514543,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 310081535,
+      "forecast_rmse_pp": 0.5442540125580443,
+      "activation_energy_abs_error_kj_mol": 0.10985080511275669,
+      "mw_at_half_release_abs_error_kda": 0.0032316095588917904,
+      "design_regret_pp": 0.3694708578304713,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 1662597554,
+      "forecast_rmse_pp": 0.17308474881694297,
+      "activation_energy_abs_error_kj_mol": 0.07657211995415025,
+      "mw_at_half_release_abs_error_kda": 0.07575518944766202,
+      "design_regret_pp": 0.17161055851934748,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 581793624,
+      "forecast_rmse_pp": 0.2634750421288488,
+      "activation_energy_abs_error_kj_mol": 0.0927991466225393,
+      "mw_at_half_release_abs_error_kda": 0.10277058574496678,
+      "design_regret_pp": 0.202571759465485,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 615091750,
+      "forecast_rmse_pp": 0.15094492622781233,
+      "activation_energy_abs_error_kj_mol": 0.16502305434082132,
+      "mw_at_half_release_abs_error_kda": 0.07751883520013614,
+      "design_regret_pp": 0.311250746473128,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 1274162962,
+      "forecast_rmse_pp": 0.5460740866560221,
+      "activation_energy_abs_error_kj_mol": 0.17182846378088357,
+      "mw_at_half_release_abs_error_kda": 0.20652764542073676,
+      "design_regret_pp": 0.4286439835531475,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 871107475,
+      "forecast_rmse_pp": 0.20344322786719415,
+      "activation_energy_abs_error_kj_mol": 0.7156429704182017,
+      "mw_at_half_release_abs_error_kda": 0.22113825501352302,
+      "design_regret_pp": 0.2190587691545005,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 1372054531,
+      "forecast_rmse_pp": 0.6854541898302032,
+      "activation_energy_abs_error_kj_mol": 0.05793314602580324,
+      "mw_at_half_release_abs_error_kda": 0.05899274813231514,
+      "design_regret_pp": 0.365083093824321,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 1947812363,
+      "forecast_rmse_pp": 0.4382376687229112,
+      "activation_energy_abs_error_kj_mol": 0.3383225983157985,
+      "mw_at_half_release_abs_error_kda": 0.0648703107881623,
+      "design_regret_pp": 0.29884296500970464,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 759674559,
+      "forecast_rmse_pp": 0.7601107636959074,
+      "activation_energy_abs_error_kj_mol": 0.06657108714513527,
+      "mw_at_half_release_abs_error_kda": 0.11876863864265097,
+      "design_regret_pp": 0.17905869863744073,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 1317882346,
+      "forecast_rmse_pp": 0.8110897018154963,
+      "activation_energy_abs_error_kj_mol": 0.21659008329973517,
+      "mw_at_half_release_abs_error_kda": 0.23530614585372334,
+      "design_regret_pp": 0.16763198355648967,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 1597454942,
+      "forecast_rmse_pp": 0.4921293263431284,
+      "activation_energy_abs_error_kj_mol": 0.021622696906760552,
+      "mw_at_half_release_abs_error_kda": 0.15923751533130392,
+      "design_regret_pp": 0.35184057724887907,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 956186559,
+      "forecast_rmse_pp": 0.953947453298501,
+      "activation_energy_abs_error_kj_mol": 0.2226230651282748,
+      "mw_at_half_release_abs_error_kda": 0.09721135198417485,
+      "design_regret_pp": 0.08349858643981634,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 1027209213,
+      "forecast_rmse_pp": 0.2405317643651962,
+      "activation_energy_abs_error_kj_mol": 0.30065871506367614,
+      "mw_at_half_release_abs_error_kda": 0.07467706909056382,
+      "design_regret_pp": 0.2974514702080171,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 823649332,
+      "forecast_rmse_pp": 0.35637415401978734,
+      "activation_energy_abs_error_kj_mol": 0.20239690434978286,
+      "mw_at_half_release_abs_error_kda": 0.10226225169162717,
+      "design_regret_pp": 0.45548189770335057,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 614604998,
+      "forecast_rmse_pp": 0.4850812199483566,
+      "activation_energy_abs_error_kj_mol": 0.24920124418795808,
+      "mw_at_half_release_abs_error_kda": 0.1285179238400751,
+      "design_regret_pp": 0.3873270878028414,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 1542356811,
+      "forecast_rmse_pp": 0.3142788810012481,
+      "activation_energy_abs_error_kj_mol": 0.009229915870903938,
+      "mw_at_half_release_abs_error_kda": 0.09764673149737568,
+      "design_regret_pp": 0.11574225260756066,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 1070391595,
+      "forecast_rmse_pp": 0.494263967444707,
+      "activation_energy_abs_error_kj_mol": 0.23988357397112736,
+      "mw_at_half_release_abs_error_kda": 0.023109790003854158,
+      "design_regret_pp": 0.12116066786986934,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 747726384,
+      "forecast_rmse_pp": 0.25641207111555075,
+      "activation_energy_abs_error_kj_mol": 0.2297051212439527,
+      "mw_at_half_release_abs_error_kda": 0.1744867386715132,
+      "design_regret_pp": 0.2838433646078471,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 884643812,
+      "forecast_rmse_pp": 0.605867153051925,
+      "activation_energy_abs_error_kj_mol": 0.0028168295835229173,
+      "mw_at_half_release_abs_error_kda": 0.05076683488970524,
+      "design_regret_pp": 0.053117416848351695,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 1123453721,
+      "forecast_rmse_pp": 0.35356654668965604,
+      "activation_energy_abs_error_kj_mol": 0.13422007210014897,
+      "mw_at_half_release_abs_error_kda": 0.06265405445333805,
+      "design_regret_pp": 0.20691356376289605,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 1347098022,
+      "forecast_rmse_pp": 0.25415544850523464,
+      "activation_energy_abs_error_kj_mol": 0.4264062818834873,
+      "mw_at_half_release_abs_error_kda": 0.0313822490609752,
+      "design_regret_pp": 0.041857565563340415,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 116971614,
+      "forecast_rmse_pp": 0.9880570247802779,
+      "activation_energy_abs_error_kj_mol": 0.09612418185398042,
+      "mw_at_half_release_abs_error_kda": 0.10460581552244363,
+      "design_regret_pp": 0.15868755976144655,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 87741063,
+      "forecast_rmse_pp": 0.3785068636874979,
+      "activation_energy_abs_error_kj_mol": 0.1003450972808082,
+      "mw_at_half_release_abs_error_kda": 0.11148031124270119,
+      "design_regret_pp": 0.26908074677535154,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 1213189789,
+      "forecast_rmse_pp": 0.2789955457150747,
+      "activation_energy_abs_error_kj_mol": 0.004182241776561568,
+      "mw_at_half_release_abs_error_kda": 0.12111717906590691,
+      "design_regret_pp": 0.16623912156285314,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 1167426679,
+      "forecast_rmse_pp": 0.5637563098608876,
+      "activation_energy_abs_error_kj_mol": 0.14407751377611078,
+      "mw_at_half_release_abs_error_kda": 0.03631609627150745,
+      "design_regret_pp": 0.21567053327404295,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 616076648,
+      "forecast_rmse_pp": 0.34458411992497995,
+      "activation_energy_abs_error_kj_mol": 0.1579809054155703,
+      "mw_at_half_release_abs_error_kda": 0.05909081919517334,
+      "design_regret_pp": 0.2636765481290979,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 1211539169,
+      "forecast_rmse_pp": 0.3051610857012197,
+      "activation_energy_abs_error_kj_mol": 0.3130216784473703,
+      "mw_at_half_release_abs_error_kda": 0.03996226983618634,
+      "design_regret_pp": 0.024924684511958617,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 80815517,
+      "forecast_rmse_pp": 0.5202408157754311,
+      "activation_energy_abs_error_kj_mol": 0.8923402855828044,
+      "mw_at_half_release_abs_error_kda": 0.004180519093289092,
+      "design_regret_pp": 0.6710906747674485,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 1039024778,
+      "forecast_rmse_pp": 0.24779751250617896,
+      "activation_energy_abs_error_kj_mol": 0.3159369877123055,
+      "mw_at_half_release_abs_error_kda": 0.13985786448492377,
+      "design_regret_pp": 0.24296085997411865,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 1217136841,
+      "forecast_rmse_pp": 0.3443433144504104,
+      "activation_energy_abs_error_kj_mol": 0.44054808249130417,
+      "mw_at_half_release_abs_error_kda": 0.09511552277334623,
+      "design_regret_pp": 0.40233403411524193,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 331507354,
+      "forecast_rmse_pp": 0.5234295487880944,
+      "activation_energy_abs_error_kj_mol": 0.15057807379490384,
+      "mw_at_half_release_abs_error_kda": 0.0310969621055186,
+      "design_regret_pp": 0.10846495610778817,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 20582460,
+      "forecast_rmse_pp": 0.7327230717726327,
+      "activation_energy_abs_error_kj_mol": 0.43614621736823267,
+      "mw_at_half_release_abs_error_kda": 0.2978159538033527,
+      "design_regret_pp": 0.20608745781621707,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 196959980,
+      "forecast_rmse_pp": 0.546457312982785,
+      "activation_energy_abs_error_kj_mol": 0.05044984046543277,
+      "mw_at_half_release_abs_error_kda": 0.053881677810935,
+      "design_regret_pp": 0.42565990122047737,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 448304993,
+      "forecast_rmse_pp": 0.5994194244742198,
+      "activation_energy_abs_error_kj_mol": 0.28040996574807764,
+      "mw_at_half_release_abs_error_kda": 0.0868144054022455,
+      "design_regret_pp": 0.16628161290118726,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 1610187201,
+      "forecast_rmse_pp": 0.9649679615802637,
+      "activation_energy_abs_error_kj_mol": 0.18082911330658646,
+      "mw_at_half_release_abs_error_kda": 0.2916930463686036,
+      "design_regret_pp": 0.1624312204894025,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 699046990,
+      "forecast_rmse_pp": 0.2391455794452758,
+      "activation_energy_abs_error_kj_mol": 0.38952499341507973,
+      "mw_at_half_release_abs_error_kda": 0.07230100064395906,
+      "design_regret_pp": 0.2297185806017623,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 1647583298,
+      "forecast_rmse_pp": 0.372499904807981,
+      "activation_energy_abs_error_kj_mol": 0.213808252369887,
+      "mw_at_half_release_abs_error_kda": 0.00869071244168751,
+      "design_regret_pp": 0.0919806480148253,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 136219924,
+      "forecast_rmse_pp": 0.4752797626794387,
+      "activation_energy_abs_error_kj_mol": 0.21890838686333325,
+      "mw_at_half_release_abs_error_kda": 0.019410572345400112,
+      "design_regret_pp": 0.2997166918415992,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 1368301859,
+      "forecast_rmse_pp": 0.2972624980807131,
+      "activation_energy_abs_error_kj_mol": 0.09662247327148066,
+      "mw_at_half_release_abs_error_kda": 0.059993350946903945,
+      "design_regret_pp": 0.17735439742061487,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 1807109059,
+      "forecast_rmse_pp": 0.4233764202656717,
+      "activation_energy_abs_error_kj_mol": 0.11748372050249145,
+      "mw_at_half_release_abs_error_kda": 0.12091964058776483,
+      "design_regret_pp": 0.4786798803622929,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 355246666,
+      "forecast_rmse_pp": 0.11154131819414753,
+      "activation_energy_abs_error_kj_mol": 0.1066810380232397,
+      "mw_at_half_release_abs_error_kda": 0.08678139011647623,
+      "design_regret_pp": 0.1631405050842929,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 1220115250,
+      "forecast_rmse_pp": 0.47486483085800085,
+      "activation_energy_abs_error_kj_mol": 0.05656914370609911,
+      "mw_at_half_release_abs_error_kda": 0.22601968469525424,
+      "design_regret_pp": 0.1638012403285387,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 554627950,
+      "forecast_rmse_pp": 0.6494139899533242,
+      "activation_energy_abs_error_kj_mol": 0.17970360898932825,
+      "mw_at_half_release_abs_error_kda": 0.19070436418945214,
+      "design_regret_pp": 0.14935326193972998,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 438735255,
+      "forecast_rmse_pp": 0.2406806900924786,
+      "activation_energy_abs_error_kj_mol": 0.11207828663010844,
+      "mw_at_half_release_abs_error_kda": 0.1735822417448052,
+      "design_regret_pp": 0.11013869589776704,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 519180850,
+      "forecast_rmse_pp": 0.43305059802187235,
+      "activation_energy_abs_error_kj_mol": 0.05670990376017926,
+      "mw_at_half_release_abs_error_kda": 0.12333142109750206,
+      "design_regret_pp": 0.2685118460270246,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 897223404,
+      "forecast_rmse_pp": 0.5877126709805816,
+      "activation_energy_abs_error_kj_mol": 0.10065840017803396,
+      "mw_at_half_release_abs_error_kda": 0.21247117189452602,
+      "design_regret_pp": 0.3472969801669734,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 743451344,
+      "forecast_rmse_pp": 0.2854431567535054,
+      "activation_energy_abs_error_kj_mol": 0.06849240381568222,
+      "mw_at_half_release_abs_error_kda": 0.1188509291165829,
+      "design_regret_pp": 0.11510295188080111,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 789298641,
+      "forecast_rmse_pp": 0.9702672045801617,
+      "activation_energy_abs_error_kj_mol": 0.43869279282269247,
+      "mw_at_half_release_abs_error_kda": 0.21953965028517786,
+      "design_regret_pp": 0.035922302602021894,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 503566886,
+      "forecast_rmse_pp": 0.26642704331618866,
+      "activation_energy_abs_error_kj_mol": 0.29409093445973156,
+      "mw_at_half_release_abs_error_kda": 0.06315068600781437,
+      "design_regret_pp": 0.3554439010256516,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 2141418417,
+      "forecast_rmse_pp": 1.0932133490349536,
+      "activation_energy_abs_error_kj_mol": 0.014834638970853575,
+      "mw_at_half_release_abs_error_kda": 0.16963010196371897,
+      "design_regret_pp": 0.09412996430491916,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 984135323,
+      "forecast_rmse_pp": 0.592058059916599,
+      "activation_energy_abs_error_kj_mol": 0.19133039310153777,
+      "mw_at_half_release_abs_error_kda": 0.08761966256358633,
+      "design_regret_pp": 0.10475367572439609,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 1769794912,
+      "forecast_rmse_pp": 0.8201528093321268,
+      "activation_energy_abs_error_kj_mol": 0.1258019008627258,
+      "mw_at_half_release_abs_error_kda": 0.03853801944976887,
+      "design_regret_pp": 0.2959438102142897,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 437551233,
+      "forecast_rmse_pp": 0.43837192546748516,
+      "activation_energy_abs_error_kj_mol": 0.07915703379180172,
+      "mw_at_half_release_abs_error_kda": 0.041191417734589564,
+      "design_regret_pp": 0.21845333124173294,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 128635078,
+      "forecast_rmse_pp": 0.8406570909795558,
+      "activation_energy_abs_error_kj_mol": 0.3876902728732574,
+      "mw_at_half_release_abs_error_kda": 0.15734316786559432,
+      "design_regret_pp": 0.45892159073037675,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 1338203082,
+      "forecast_rmse_pp": 0.2967516026469416,
+      "activation_energy_abs_error_kj_mol": 0.08363080400286549,
+      "mw_at_half_release_abs_error_kda": 0.10937474721412244,
+      "design_regret_pp": 0.08192493102588116,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 1624972859,
+      "forecast_rmse_pp": 0.2561833363708057,
+      "activation_energy_abs_error_kj_mol": 0.03183107483290826,
+      "mw_at_half_release_abs_error_kda": 0.23126019376236684,
+      "design_regret_pp": 0.5251331798630154,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    },
+    {
+      "seed": 1282105080,
+      "forecast_rmse_pp": 0.49171977476638284,
+      "activation_energy_abs_error_kj_mol": 0.31015950126460723,
+      "mw_at_half_release_abs_error_kda": 0.19061228779389694,
+      "design_regret_pp": 0.1387712454703447,
+      "nominal_feasible": true,
+      "all_corners_feasible": true
+    }
+  ]
+}

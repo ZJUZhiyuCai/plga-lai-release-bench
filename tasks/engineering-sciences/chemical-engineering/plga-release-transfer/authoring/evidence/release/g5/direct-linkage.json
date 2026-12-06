@@ -1,0 +1,7 @@
+{
+  "scored_or_reference_curves_checked": 17,
+  "uniquely_matching": 17,
+  "verified_unique_against_opening": 17,
+  "workbook_formulations": 321,
+  "comparison": "A1 inputs directly against all workbook curves, in chronological order; all positive-time observations have |time error| <= 0.505 d and |release error| <= 0.05 pp plus floating-point tolerance. No v0.4 task data used."
+}

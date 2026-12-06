@@ -1,0 +1,37 @@
+{
+  "attribution": "Zeng et al., PLOS ONE (2023), CC BY 4.0, doi:10.1371/journal.pone.0292861",
+  "source": "Study methods and reported confirmation settings, as recorded in the v0.4 public inputs. Direct assay measurements come from the S1 workbook.",
+  "assay_protocol": {
+    "apparatus": "30 mL cylindrical tube in horizontally shaking water bath",
+    "medium": "0.1 M phosphate buffer + 0.02% w/v sodium azide",
+    "pH": 7.4,
+    "temperature_C": 37,
+    "temperature_tolerance_C": 0.5,
+    "agitation_rpm": 72,
+    "medium_volume_ml": 25,
+    "microsphere_mass_mg": 10,
+    "sample_volume_ml": 2,
+    "replacement_volume_ml": 2,
+    "replacement_temperature": "same as bath",
+    "separation": "5000 rpm centrifugation 10 min; microsphere pellet returned to original tube",
+    "assay": "HPLC-UV 218 nm",
+    "sampling_days": [
+      1,
+      3,
+      7,
+      14,
+      21,
+      28
+    ],
+    "replicates_per_labeled_batch": 3,
+    "dispersion_type": "SD",
+    "cumulative_release_correction": "Cumulative mass equals current concentration times 25 mL plus the sum of prior sample concentrations times 2 mL. Divide by assayed initial payload. Terminal residual matrix extraction is unreported.",
+    "sampling_mode": "Static bath with sample replacement",
+    "time_zero_observed": false
+  },
+  "confirmation_factors": {
+    "X1": 4.48,
+    "X2": 259.46,
+    "X3": 10.1
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "fixed_grid_size": 39,
+  "per_instance": {
+    "DENSE_HIGH": {
+      "blueprint_fixed_grid": 2.7749270730044975,
+      "v04_grid_original": 2.781774688397062,
+      "fixed_grid_original": 2.7749270730044975,
+      "fixed_grid_rounded_legacy_cli": 2.7918368027561327,
+      "fixed_grid_rounded_merged_cli": 2.7918368027561327,
+      "merged_minus_original_cli_pp": 0.0,
+      "rounding_delta_pp": 0.016909729751635183
+    },
+    "DENSE_LOW": {
+      "blueprint_fixed_grid": 1.2240450770508347,
+      "v04_grid_original": 1.2310046476274572,
+      "fixed_grid_original": 1.2240450770508347,
+      "fixed_grid_rounded_legacy_cli": 1.2505300408040145,
+      "fixed_grid_rounded_merged_cli": 1.2505300408040145,
+      "merged_minus_original_cli_pp": 0.0,
+      "rounding_delta_pp": 0.02648496375317988
+    },
+    "DENSE_MID": {
+      "blueprint_fixed_grid": 2.6813803268654346,
+      "v04_grid_original": 2.677264436315642,
+      "fixed_grid_original": 2.6813803268654346,
+      "fixed_grid_rounded_legacy_cli": 2.682770974637739,
+      "fixed_grid_rounded_merged_cli": 2.682770974637739,
+      "merged_minus_original_cli_pp": 0.0,
+      "rounding_delta_pp": 0.0013906477723044652
+    },
+    "ESTER_HI": {
+      "blueprint_fixed_grid": 4.222446899098548,
+      "v04_grid_original": 4.225390555525953,
+      "fixed_grid_original": 4.222446899098548,
+      "fixed_grid_rounded_legacy_cli": 4.222722510644594,
+      "fixed_grid_rounded_merged_cli": 4.222717997386283,
+      "merged_minus_original_cli_pp": -4.513258311078516e-06,
+      "rounding_delta_pp": 0.00027561154604605065
+    },
+    "PRED_FORM_4": {
+      "blueprint_fixed_grid": 4.424682267444007,
+      "v04_grid_original": 4.4250981572371515,
+      "fixed_grid_original": 4.424682267444007,
+      "fixed_grid_rounded_legacy_cli": 4.397105432519697,
+      "fixed_grid_rounded_merged_cli": 4.397105432519679,
+      "merged_minus_original_cli_pp": -1.865174681370263e-14,
+      "rounding_delta_pp": -0.027576834924309956
+    },
+    "CO_85_15": {
+      "blueprint_fixed_grid": 3.765413378953071,
+      "v04_grid_original": 3.7801553521746074,
+      "fixed_grid_original": 3.765413378953071,
+      "fixed_grid_rounded_legacy_cli": 3.736628158182341,
+      "fixed_grid_rounded_merged_cli": 3.736628158182341,
+      "merged_minus_original_cli_pp": 0.0,
+      "rounding_delta_pp": -0.028785220770729758
+    }
+  }
+}

@@ -6,7 +6,8 @@ __pycache__/
 /jobs/
 /runs/
 /private/
-/tasks/**/authoring/
-/tasks/**/tests/
-/tasks/**/solution/
 *.zip
+*.py[cod]
+.pytest_cache/
+*.pem
+*.key

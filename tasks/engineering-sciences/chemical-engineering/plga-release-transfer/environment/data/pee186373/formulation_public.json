@@ -1,0 +1,34 @@
+{
+  "curves": [
+    {
+      "curve_id": "X52193ce886",
+      "particle_d50_um": 28.0,
+      "drug_loading_wt_pct": 23.9
+    },
+    {
+      "curve_id": "X0726aaf22b",
+      "particle_d50_um": 16.5,
+      "drug_loading_wt_pct": 8.0
+    },
+    {
+      "curve_id": "Xbb912e2361",
+      "particle_d50_um": 25.5,
+      "drug_loading_wt_pct": 17.2
+    }
+  ],
+  "api": {
+    "logp_band": "moderate-to-high (3-5)"
+  },
+  "polymer": {
+    "supplier_nominal_mw_kda": 45.0,
+    "lactide_glycolide_ratio": [
+      50,
+      50
+    ]
+  },
+  "release_assay": {
+    "temperature_c": 37,
+    "medium": "neutral aqueous buffer"
+  },
+  "t_cutoff_d": 3.2
+}

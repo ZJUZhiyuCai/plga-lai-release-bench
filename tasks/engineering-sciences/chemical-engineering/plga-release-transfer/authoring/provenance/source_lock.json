@@ -1,0 +1,16 @@
+{
+  "workbook": "mp_dataset_initial.xlsx",
+  "sha256": "af82192201108cf9c0c63d36065730b8178aed84c639f0b688317b663cf6784a",
+  "bytes": 414645,
+  "license": "CC BY 4.0",
+  "dataset_doi": "10.17632/zzvtdrcy76.2",
+  "doi_status": "已核对",
+  "note": "v0.4 的旧引用 10.17632/b35k7n5f79.2 已核实不存在。DOI.org 和 DataCite 均返回 404。",
+  "study_dois": [
+    "10.1016/j.ejpb.2023.08.006",
+    "10.1002/btm2.10298",
+    "10.1208/s12249-010-9445-5",
+    "10.2147/DDDT.S78407"
+  ],
+  "allocation": "allocation_manifest.json"
+}
