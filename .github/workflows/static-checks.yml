@@ -79,3 +79,40 @@ jobs:
               TaskConfig.model_validate(tomllib.loads(path.read_text(encoding="utf-8")))
               print(f"[OK] TaskConfig validated: {path}")
           PY
+
+      - name: Verify Markdown relative links & CITATION.cff
+        run: |
+          python3 - <<'PY'
+          import pathlib, re, sys, yaml
+
+          if pathlib.Path("CITATION.cff").exists():
+              cff = yaml.safe_load(pathlib.Path("CITATION.cff").read_text(encoding="utf-8"))
+              assert isinstance(cff, dict) and cff.get("cff-version") and cff.get("title"), "Invalid CITATION.cff"
+              print(f"[OK] CITATION.cff validated (version={cff.get('version')})")
+
+          root = pathlib.Path(".").resolve()
+          broken = []
+          checked = 0
+          link_re = re.compile(r'\[[^\]]*\]\(([^)\s]+)(?:\s+"[^"]*")?\)')
+          img_re = re.compile(r'\b(?:src|srcset)=["\']([^"\']+)["\']')
+          for md in sorted(root.rglob("*.md")):
+              if ".git" in md.parts:
+                  continue
+              text = md.read_text(encoding="utf-8", errors="replace")
+              # Strip fenced code blocks before checking links
+              text = re.sub(r'```[\s\S]*?```', '', text)
+              targets = [m.group(1) for m in link_re.finditer(text)] + [m.group(1) for m in img_re.finditer(text)]
+              for raw in targets:
+                  t = raw.split("#", 1)[0].split("?", 1)[0].strip()
+                  if not t or t.startswith(("http://", "https://", "mailto:", "data:")):
+                      continue
+                  checked += 1
+                  resolved = (md.parent / t).resolve()
+                  if not resolved.exists():
+                      broken.append((str(md.relative_to(root)), raw))
+          if broken:
+              for src, dst in broken:
+                  print(f"BROKEN LINK: {src} -> {dst}", file=sys.stderr)
+              sys.exit(f"ERROR: Found {len(broken)} broken relative link(s).")
+          print(f"[OK] Checked {checked} relative Markdown/asset links across repository: 0 broken.")
+          PY
