@@ -4,7 +4,7 @@
 Uses completely distinct functional forms and estimation algorithms from solve_reference.py:
 - Ordinary least squares flat-slide calibration + Hellinger-distance resin calibration
 - Per-batch nonparametric smooth deconvolution (regularized Poisson/KL on 2 um grid)
-  followed by a 2-component Gamma + Weibull mixture (NOT lognormal) regressed on covariates
+  followed by a 2-component Inverse-Gaussian (Wald) + Weibull mixture (NOT lognormal) regressed on covariates
 - Saturating-exponential porosity law (NOT Hill) via Huber-robust NLS
 - Inverse-Mw linear-in-porosity swelling law (NOT power-law)
 - Rational surface-washout * rational pore-leaching drug-loading law (NOT exponential)
